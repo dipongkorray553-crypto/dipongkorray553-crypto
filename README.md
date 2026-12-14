@@ -2,7 +2,11 @@
 
 <img src="assets/hero-banner.svg" alt="DIPONGKOR — Building Digital Experiences with Code, Creativity and AI" width="100%"/>
 
+<img src="https://github.com/dipongkorray553-crypto.png?size=120" alt="Dipongkor Roy GitHub profile picture" width="120"/>
+
 # DIPONGKOR ROY
+
+**[@dipongkorray553-crypto](https://github.com/dipongkorray553-crypto)** · Bangladesh
 
 **Building Digital Experiences with Code, Creativity & AI.**
 
