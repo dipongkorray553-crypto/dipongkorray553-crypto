@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="DIPONGKOR — Building Digital Experiences with Code, Creativity and AI">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2F7BFF"/><stop offset="1" stop-color="#3DE0FF"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#2F7BFF" stop-opacity=".28"/><stop offset="1" stop-color="#2F7BFF" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#263653" stroke-opacity=".45" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1200" height="320" fill="#050A18"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <circle cx="1010" cy="90" r="210" fill="url(#glow)"/>
+  <path d="M60 48h4v224h-4z" fill="url(#accent)"/>
+  <g transform="translate(94 96)">
+    <rect width="128" height="128" rx="28" fill="#101A30" stroke="#263653" stroke-width="2"/>
+    <path d="M37 31h22c19 0 31 13 31 33s-12 33-31 33H37V31zm21 17v32h4c9 0 14-6 14-16s-5-16-14-16h-4z" fill="url(#accent)"/>
+  </g>
+  <text x="262" y="146" fill="#F2F6FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="62" font-weight="700" letter-spacing="6">DIPONGKOR</text>
+  <text x="266" y="198" fill="#3DE0FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" letter-spacing="2">Your Personal Knowledge Space</text>
+  <text x="266" y="238" fill="#9AA9C4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19">Building Digital Experiences with Code, Creativity &amp; AI.</text>
+  <rect x="266" y="262" width="420" height="3" rx="2" fill="url(#accent)"/>
+  <text x="1136" y="292" text-anchor="end" fill="#9AA9C4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="3">APP · WEB · AI</text>
+</svg>

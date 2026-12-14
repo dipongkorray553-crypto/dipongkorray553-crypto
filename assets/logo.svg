@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="DIPONGKOR logo">
+  <defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2F7BFF"/><stop offset="1" stop-color="#3DE0FF"/></linearGradient></defs>
+  <rect width="256" height="256" rx="56" fill="#050A18"/>
+  <rect x="8" y="8" width="240" height="240" rx="50" fill="none" stroke="#263653" stroke-width="2"/>
+  <path d="M74 62h44c38 0 62 26 62 66s-24 66-62 66H74V62zm42 34v64h8c18 0 28-13 28-32s-10-32-28-32h-8z" fill="url(#a)"/>
+  <path d="M168 62h14v20h-14z" fill="#3DE0FF"/>
+</svg>

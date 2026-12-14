@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="180" viewBox="0 0 320 180" role="img" aria-label="WEB project card">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2F7BFF"/><stop offset="1" stop-color="#3DE0FF"/></linearGradient><pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#263653" stroke-opacity=".5"/></pattern></defs>
+  <rect x="1" y="1" width="318" height="178" rx="14" fill="#050A18" stroke="url(#g)" stroke-width="2"/>
+  <rect x="1" y="1" width="318" height="178" rx="14" fill="url(#p)"/>
+  <circle cx="46" cy="46" r="13" fill="#101A30" stroke="url(#g)" stroke-width="2"/>
+  <path d="M39 46l5 5 9-10" fill="none" stroke="#3DE0FF" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="24" y="118" fill="#F2F6FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="3">WEB</text>
+  <rect x="24" y="134" width="76" height="3" rx="2" fill="url(#g)"/>
+</svg>
