@@ -1,0 +1,52 @@
+name: Validate profile assets
+
+on:
+  push:
+    branches: [main]
+    paths: ['README.md', 'assets/**', '.github/workflows/validate-profile.yml']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Verify README asset references exist
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, sys
+          readme = pathlib.Path('README.md').read_text(encoding='utf-8')
+          refs = re.findall(r'(?:src|href)="(assets/[^"]+)"', readme)
+          refs += re.findall(r'\]\((assets/[^)]+)\)', readme)
+          missing = sorted({ref for ref in refs if not pathlib.Path(ref).is_file()})
+          if missing:
+              print('Missing assets: ' + ', '.join(missing))
+              sys.exit(1)
+          print(f'Checked {len(set(refs))} local asset references — all present')
+          PY
+
+      - name: Verify every SVG asset parses
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import pathlib, sys
+          import xml.etree.ElementTree as ET
+          files = sorted(pathlib.Path('assets').glob('*.svg'))
+          bad = []
+          for f in files:
+              try:
+                  ET.parse(f)
+              except ET.ParseError as exc:
+                  bad.append(f'{f}: {exc}')
+          if bad:
+              print('\n'.join(bad))
+              sys.exit(1)
+          print(f'Parsed {len(files)} SVG assets successfully')
+          PY
