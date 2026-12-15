@@ -1,66 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="240" viewBox="0 0 800 240" role="img" aria-label="Stack">
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-label="Stack">
   <defs>
     <style>
-      .title{font:700 18px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#1f2328;}
-      .sub{font:400 12px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#656d76;}
-      .label{font:600 13px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#656d76;}
-      .val{font:700 22px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#1f2328;}
-      .small{font:400 11px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#656d76;}
-      @keyframes popIn { 0%{transform:scale(0); opacity:0} 60%{transform:scale(1.15); opacity:1} 100%{transform:scale(1); opacity:1} }
+      .title{font:700 22px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; fill:#0A1F3A;}
+      .sub{font:400 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; fill:#4A6A8A;}
+      .label{font:600 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; fill:#4A6A8A;}
+      .val{font:700 26px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; fill:#0A1F3A;}
+      .small{font:400 11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; fill:#4A6A8A;}
+      @keyframes popIn { 0%{transform:scale(0); opacity:0} 60%{transform:scale(1.12); opacity:1} 100%{transform:scale(1); opacity:1} }
       @keyframes fadeIn { from{opacity:0} to{opacity:1} }
-      @keyframes barGrow { from{transform:scaleY(0)} to{transform:scaleY(1)} }
+      @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.35} }
+      @keyframes blink { 0%,49%{opacity:1} 50%,100%{opacity:0} }
     </style>
+    <linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F4F9FF"/>
+      <stop offset="100%" stop-color="#EAF2FF"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
-  <rect x="0.5" y="0.5" width="799" height="239" rx="10" fill="#ffffff" stroke="#d0d7de"/>
-  <text x="24" y="36" class="title">Stack</text>
-  <text x="24" y="56" class="sub">tools I build with</text>
-  <g style="animation:popIn .35s ease 0.20s both; transform-origin:85px 101px">
-      <rect x="30" y="82" width="110" height="38" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
-      <rect x="40" y="94" width="14" height="14" rx="3" fill="#7F52FF" opacity="0.9"/>
-      <text x="62" y="106" style="font:600 12px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#1f2328">Kotlin</text>
-    </g><g style="animation:popIn .35s ease 0.32s both; transform-origin:211px 101px">
-      <rect x="156" y="82" width="110" height="38" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
-      <rect x="166" y="94" width="14" height="14" rx="3" fill="#3DDC84" opacity="0.9"/>
-      <text x="188" y="106" style="font:600 12px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#1f2328">Android</text>
-    </g><g style="animation:popIn .35s ease 0.44s both; transform-origin:337px 101px">
-      <rect x="282" y="82" width="110" height="38" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
-      <rect x="292" y="94" width="14" height="14" rx="3" fill="#4285F4" opacity="0.9"/>
-      <text x="314" y="106" style="font:600 12px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#1f2328">Compose</text>
-    </g><g style="animation:popIn .35s ease 0.56s both; transform-origin:463px 101px">
-      <rect x="408" y="82" width="110" height="38" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
-      <rect x="418" y="94" width="14" height="14" rx="3" fill="#3178C6" opacity="0.9"/>
-      <text x="440" y="106" style="font:600 12px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#1f2328">TypeScript</text>
-    </g><g style="animation:popIn .35s ease 0.68s both; transform-origin:589px 101px">
-      <rect x="534" y="82" width="110" height="38" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
-      <rect x="544" y="94" width="14" height="14" rx="3" fill="#61DAFB" opacity="0.9"/>
-      <text x="566" y="106" style="font:600 12px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#1f2328">React</text>
-    </g><g style="animation:popIn .35s ease 0.80s both; transform-origin:715px 101px">
-      <rect x="660" y="82" width="110" height="38" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
-      <rect x="670" y="94" width="14" height="14" rx="3" fill="#1f2328" opacity="0.9"/>
-      <text x="692" y="106" style="font:600 12px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#1f2328">Next.js</text>
-    </g><g style="animation:popIn .35s ease 0.92s both; transform-origin:85px 155px">
-      <rect x="30" y="136" width="110" height="38" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
-      <rect x="40" y="148" width="14" height="14" rx="3" fill="#3776AB" opacity="0.9"/>
-      <text x="62" y="160" style="font:600 12px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#1f2328">Python</text>
-    </g><g style="animation:popIn .35s ease 1.04s both; transform-origin:211px 155px">
-      <rect x="156" y="136" width="110" height="38" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
-      <rect x="166" y="148" width="14" height="14" rx="3" fill="#5FA04E" opacity="0.9"/>
-      <text x="188" y="160" style="font:600 12px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#1f2328">Node.js</text>
-    </g><g style="animation:popIn .35s ease 1.16s both; transform-origin:337px 155px">
-      <rect x="282" y="136" width="110" height="38" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
-      <rect x="292" y="148" width="14" height="14" rx="3" fill="#FFCA28" opacity="0.9"/>
-      <text x="314" y="160" style="font:600 12px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#1f2328">Firebase</text>
-    </g><g style="animation:popIn .35s ease 1.28s both; transform-origin:463px 155px">
-      <rect x="408" y="136" width="110" height="38" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
-      <rect x="418" y="148" width="14" height="14" rx="3" fill="#3FCF8E" opacity="0.9"/>
-      <text x="440" y="160" style="font:600 12px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#1f2328">Supabase</text>
-    </g><g style="animation:popIn .35s ease 1.40s both; transform-origin:589px 155px">
-      <rect x="534" y="136" width="110" height="38" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
-      <rect x="544" y="148" width="14" height="14" rx="3" fill="#F05032" opacity="0.9"/>
-      <text x="566" y="160" style="font:600 12px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#1f2328">Git</text>
-    </g><g style="animation:popIn .35s ease 1.52s both; transform-origin:715px 155px">
-      <rect x="660" y="136" width="110" height="38" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
-      <rect x="670" y="148" width="14" height="14" rx="3" fill="#2496ED" opacity="0.9"/>
-      <text x="692" y="160" style="font:600 12px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#1f2328">Docker</text>
+  <rect x="0.5" y="0.5" width="1119" height="299" rx="14" fill="url(#bgG)" stroke="#B9D4F5"/>
+  <rect x="0.5" y="0.5" width="1119" height="299" rx="14" fill="none" stroke="#0A5FD8" stroke-opacity="0.12"/>
+  <text x="28" y="40" class="title">Stack</text>
+  <text x="28" y="62" class="sub">tools I build with</text>
+  <g style="animation:popIn .35s ease 0.15s both; transform-origin:153px 114px">
+      <rect x="28" y="90" width="250" height="48" rx="8" fill="#EAF2FF" stroke="#B9D4F5"/>
+      <rect x="28" y="90" width="4" height="48" rx="2" fill="#7F52FF" opacity="0.9"/>
+      <rect x="44" y="104" width="16" height="16" rx="4" fill="#7F52FF" opacity="0.85"/>
+      <text x="70" y="118" style="font:600 13px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#0A1F3A">Kotlin</text>
+    </g><g style="animation:popIn .35s ease 0.25s both; transform-origin:423px 114px">
+      <rect x="298" y="90" width="250" height="48" rx="8" fill="#EAF2FF" stroke="#B9D4F5"/>
+      <rect x="298" y="90" width="4" height="48" rx="2" fill="#3DDC84" opacity="0.9"/>
+      <rect x="314" y="104" width="16" height="16" rx="4" fill="#3DDC84" opacity="0.85"/>
+      <text x="340" y="118" style="font:600 13px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#0A1F3A">Android</text>
+    </g><g style="animation:popIn .35s ease 0.35s both; transform-origin:693px 114px">
+      <rect x="568" y="90" width="250" height="48" rx="8" fill="#EAF2FF" stroke="#B9D4F5"/>
+      <rect x="568" y="90" width="4" height="48" rx="2" fill="#4285F4" opacity="0.9"/>
+      <rect x="584" y="104" width="16" height="16" rx="4" fill="#4285F4" opacity="0.85"/>
+      <text x="610" y="118" style="font:600 13px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#0A1F3A">Jetpack Compose</text>
+    </g><g style="animation:popIn .35s ease 0.45s both; transform-origin:963px 114px">
+      <rect x="838" y="90" width="250" height="48" rx="8" fill="#EAF2FF" stroke="#B9D4F5"/>
+      <rect x="838" y="90" width="4" height="48" rx="2" fill="#3178C6" opacity="0.9"/>
+      <rect x="854" y="104" width="16" height="16" rx="4" fill="#3178C6" opacity="0.85"/>
+      <text x="880" y="118" style="font:600 13px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#0A1F3A">TypeScript</text>
+    </g><g style="animation:popIn .35s ease 0.55s both; transform-origin:153px 178px">
+      <rect x="28" y="154" width="250" height="48" rx="8" fill="#EAF2FF" stroke="#B9D4F5"/>
+      <rect x="28" y="154" width="4" height="48" rx="2" fill="#61DAFB" opacity="0.9"/>
+      <rect x="44" y="168" width="16" height="16" rx="4" fill="#61DAFB" opacity="0.85"/>
+      <text x="70" y="182" style="font:600 13px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#0A1F3A">React</text>
+    </g><g style="animation:popIn .35s ease 0.65s both; transform-origin:423px 178px">
+      <rect x="298" y="154" width="250" height="48" rx="8" fill="#EAF2FF" stroke="#B9D4F5"/>
+      <rect x="298" y="154" width="4" height="48" rx="2" fill="#0A1F3A" opacity="0.9"/>
+      <rect x="314" y="168" width="16" height="16" rx="4" fill="#0A1F3A" opacity="0.85"/>
+      <text x="340" y="182" style="font:600 13px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#0A1F3A">Next.js</text>
+    </g><g style="animation:popIn .35s ease 0.75s both; transform-origin:693px 178px">
+      <rect x="568" y="154" width="250" height="48" rx="8" fill="#EAF2FF" stroke="#B9D4F5"/>
+      <rect x="568" y="154" width="4" height="48" rx="2" fill="#3776AB" opacity="0.9"/>
+      <rect x="584" y="168" width="16" height="16" rx="4" fill="#3776AB" opacity="0.85"/>
+      <text x="610" y="182" style="font:600 13px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#0A1F3A">Python</text>
+    </g><g style="animation:popIn .35s ease 0.85s both; transform-origin:963px 178px">
+      <rect x="838" y="154" width="250" height="48" rx="8" fill="#EAF2FF" stroke="#B9D4F5"/>
+      <rect x="838" y="154" width="4" height="48" rx="2" fill="#5FA04E" opacity="0.9"/>
+      <rect x="854" y="168" width="16" height="16" rx="4" fill="#5FA04E" opacity="0.85"/>
+      <text x="880" y="182" style="font:600 13px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#0A1F3A">Node.js</text>
+    </g><g style="animation:popIn .35s ease 0.95s both; transform-origin:153px 242px">
+      <rect x="28" y="218" width="250" height="48" rx="8" fill="#EAF2FF" stroke="#B9D4F5"/>
+      <rect x="28" y="218" width="4" height="48" rx="2" fill="#FFCA28" opacity="0.9"/>
+      <rect x="44" y="232" width="16" height="16" rx="4" fill="#FFCA28" opacity="0.85"/>
+      <text x="70" y="246" style="font:600 13px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#0A1F3A">Firebase</text>
+    </g><g style="animation:popIn .35s ease 1.05s both; transform-origin:423px 242px">
+      <rect x="298" y="218" width="250" height="48" rx="8" fill="#EAF2FF" stroke="#B9D4F5"/>
+      <rect x="298" y="218" width="4" height="48" rx="2" fill="#3FCF8E" opacity="0.9"/>
+      <rect x="314" y="232" width="16" height="16" rx="4" fill="#3FCF8E" opacity="0.85"/>
+      <text x="340" y="246" style="font:600 13px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#0A1F3A">Supabase</text>
+    </g><g style="animation:popIn .35s ease 1.15s both; transform-origin:693px 242px">
+      <rect x="568" y="218" width="250" height="48" rx="8" fill="#EAF2FF" stroke="#B9D4F5"/>
+      <rect x="568" y="218" width="4" height="48" rx="2" fill="#0A5FD8" opacity="0.9"/>
+      <rect x="584" y="232" width="16" height="16" rx="4" fill="#0A5FD8" opacity="0.85"/>
+      <text x="610" y="246" style="font:600 13px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#0A1F3A">Git/GitHub</text>
+    </g><g style="animation:popIn .35s ease 1.25s both; transform-origin:963px 242px">
+      <rect x="838" y="218" width="250" height="48" rx="8" fill="#EAF2FF" stroke="#B9D4F5"/>
+      <rect x="838" y="218" width="4" height="48" rx="2" fill="#2496ED" opacity="0.9"/>
+      <rect x="854" y="232" width="16" height="16" rx="4" fill="#2496ED" opacity="0.85"/>
+      <text x="880" y="246" style="font:600 13px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#0A1F3A">Docker</text>
     </g>
 </svg>

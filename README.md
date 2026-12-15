@@ -23,6 +23,13 @@
 <br/>
 
 <picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/cards-light/focus.svg" />
+  <img src="assets/cards/focus.svg" alt="Focus radar" width="100%" />
+</picture>
+
+<br/>
+
+<picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/cards-light/stats.svg" />
   <img src="assets/cards/stats.svg" alt="GitHub stats" width="100%" />
 </picture>
