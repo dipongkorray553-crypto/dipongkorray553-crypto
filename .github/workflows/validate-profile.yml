@@ -38,7 +38,7 @@ jobs:
           python3 - <<'PY'
           import pathlib, sys
           import xml.etree.ElementTree as ET
-          files = sorted(pathlib.Path('assets').glob('*.svg'))
+          files = sorted(pathlib.Path('assets').rglob('*.svg'))
           bad = []
           for f in files:
               try:

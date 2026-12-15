@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="250" viewBox="0 0 800 250" role="img" aria-label="Projects">
+  <defs>
+    <style>
+      .title{font:700 18px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#1f2328;}
+      .sub{font:400 12px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#656d76;}
+      .label{font:600 13px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#656d76;}
+      .val{font:700 22px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#1f2328;}
+      .small{font:400 11px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#656d76;}
+      @keyframes popIn { 0%{transform:scale(0); opacity:0} 60%{transform:scale(1.15); opacity:1} 100%{transform:scale(1); opacity:1} }
+      @keyframes fadeIn { from{opacity:0} to{opacity:1} }
+      @keyframes barGrow { from{transform:scaleY(0)} to{transform:scaleY(1)} }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="799" height="249" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="24" y="36" class="title">Projects</text>
+  <text x="24" y="56" class="sub">real public repos</text>
+  <g style="animation:popIn .35s ease 0.20s both; transform-origin:208px 117px"><rect x="28" y="82" width="360" height="70" rx="8" fill="#f6f8fa" stroke="#d0d7de"/><rect x="42" y="96" width="12" height="12" rx="3" fill="#3DDC84"/><text x="62" y="107" style="font:700 13px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#0969da">JANAPAD-USER</text><text x="62" y="127" style="font:400 10px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#656d76">Bengali community app prototype (Android WebView shell).</text><text x="62" y="142" style="font:400 10px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#656d76">● Android</text></g><g style="animation:popIn .35s ease 0.35s both; transform-origin:592px 117px"><rect x="412" y="82" width="360" height="70" rx="8" fill="#f6f8fa" stroke="#d0d7de"/><rect x="426" y="96" width="12" height="12" rx="3" fill="#7F52FF"/><text x="446" y="107" style="font:700 13px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#0969da">janapad-user2</text><text x="446" y="127" style="font:400 10px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#656d76">Community app for Patgram: posts, donors, jobs, moderation.</text><text x="446" y="142" style="font:400 10px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#656d76">● Kotlin</text></g><g style="animation:popIn .35s ease 0.50s both; transform-origin:208px 203px"><rect x="28" y="168" width="360" height="70" rx="8" fill="#f6f8fa" stroke="#d0d7de"/><rect x="42" y="182" width="12" height="12" rx="3" fill="#7F52FF"/><text x="62" y="193" style="font:700 13px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#0969da">janapad-admin</text><text x="62" y="213" style="font:400 10px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#656d76">Admin console for content approval, notices, reports.</text><text x="62" y="228" style="font:400 10px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#656d76">● Kotlin</text></g><g style="animation:popIn .35s ease 0.65s both; transform-origin:592px 203px"><rect x="412" y="168" width="360" height="70" rx="8" fill="#f6f8fa" stroke="#d0d7de"/><rect x="426" y="182" width="12" height="12" rx="3" fill="#58a6ff"/><text x="446" y="193" style="font:700 13px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#0969da">dipongkor-portfolio</text><text x="446" y="213" style="font:400 10px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#656d76">Portfolio of public work and credited upstream references.</text><text x="446" y="228" style="font:400 10px ui-monospace,SFMono-Regular,Menlo,monospace; fill:#656d76">● Web</text></g>
+</svg>
