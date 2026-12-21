@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-20T04:57:17.583Z",
+  "generatedAt": "2026-12-21T05:37:13.701Z",
   "source": "github",
   "login": "dipongkorray553-crypto",
-  "publicRepos": 19,
+  "publicRepos": 16,
   "followers": 1,
-  "following": 3,
+  "following": 4,
   "totalStars": 3,
-  "totalForks": 0,
-  "totalCommits": 110,
+  "totalForks": 1,
+  "totalCommits": 72,
   "totalPRs": 12,
   "totalIssues": 0,
-  "totalContributions": 142,
+  "totalContributions": 101,
   "longestStreak": 3,
   "currentStreak": 2,
   "topLanguages": [
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "pct": 73.04
+      "pct": 73.15
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "pct": 22.41
+      "pct": 22.44
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
-      "pct": 3.11
+      "pct": 3.12
     },
     {
       "name": "JavaScript",
@@ -35,14 +35,14 @@
       "pct": 0.77
     },
     {
-      "name": "HTML",
-      "color": "#e34c26",
-      "pct": 0.24
-    },
-    {
       "name": "Shell",
       "color": "#89e051",
       "pct": 0.19
+    },
+    {
+      "name": "CSS",
+      "color": "#663399",
+      "pct": 0.15
     }
   ]
 }
